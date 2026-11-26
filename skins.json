@@ -11,8 +11,7 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "Hasumi_BikiniW_Hi_0.7.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191401,
@@ -26,8 +25,7 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "Hasumi_BunnyB_Hi_0.9.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191402,
@@ -41,8 +39,7 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "Hasumi_BunnyW_Hi_0.9.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191403,
@@ -56,8 +53,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_BikiniB_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191404,
@@ -71,8 +67,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_BikiniW_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191405,
@@ -86,8 +81,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_BunnyB_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191406,
@@ -101,8 +95,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_BunnyB_Pony_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191407,
@@ -116,8 +109,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_BunnyW_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191408,
@@ -131,8 +123,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_CowSwimsuit_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191409,
@@ -146,8 +137,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_Tracksuit_Pony_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191410,
@@ -161,8 +151,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Hasumi_Uniform_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  },
  {
   "id": 191411,
@@ -176,7 +165,6 @@
   "directory": "chars/char11",
   "image": "Covers/char11.png",
   "pmx": "Hutao Summer.pmx",
-  "base": "https://carlutic.github.io/paperplane_28/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_28/"
  }
 ]
